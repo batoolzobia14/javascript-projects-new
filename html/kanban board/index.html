@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kanban Board</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <h1 class="title">Advanced Kanban Board</h1>
+
+    <div class="add-task-box">
+        <input type="text" id="taskInput" placeholder="Enter new task..." />
+        
+        <select id="priority">
+            <option value="normal">Normal</option>
+            <option value="high">High</option>
+            <option value="urgent">Urgent</option>
+        </select>
+
+        <button id="addTask">Add Task</button>
+    </div>
+
+    <div class="kanban-container">
+
+        <div class="column">
+            <h2>To Do</h2>
+            <div class="dropzone" id="todo"></div>
+        </div>
+
+        <div class="column">
+            <h2>In Progress</h2>
+            <div class="dropzone" id="progress"></div>
+        </div>
+
+        <div class="column">
+            <h2>Done</h2>
+            <div class="dropzone" id="done"></div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
